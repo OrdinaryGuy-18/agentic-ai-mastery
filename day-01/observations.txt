@@ -1,0 +1,17 @@
+## chatgpt response
+
+Prompt 1:- Simple Essay like explanation
+Prompt 2:- Included Key concepts that we need to understand too when explaining as a Professor.
+Prompt 3:- Nothing flashy. Just five points saying what DBMS could do and can
+
+## gemini response
+
+Prompt 1:- Simple things of DBMS explained. 
+Prompt 2:- Fully adapted to the role of a professor and explained things how a professor teach too. Gave a Professor's advice section at last to make it look real.
+Prompt 3:- Gave five points but included catchy nicknames for each key functions of DBMS.
+
+## differences between Agents
+
+- Chatgpt explained it like top to bottom in first prompt, gemini did that too but slightly less info
+- Chatgpt does included some key concepts or a technical terms a 2nd year students could have known, but gemini even adapted itself as a professor and stayed true to the prompt.
+- Chatgpt gave what been asked. Gemini took it and slightly modified to boost the understanding level to users by including catchy nicknames to the DBMS functions
