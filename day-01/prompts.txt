@@ -1,1 +1,3 @@
-
+Explain DBMS
+Explain DBMS as a Professor to a 2nd year CSE Student with examples
+Explain DBMS with 5 bullet points, simple language, no technical jargon
